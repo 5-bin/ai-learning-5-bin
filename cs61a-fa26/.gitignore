@@ -3,3 +3,14 @@
 
 # 本地学习记录
 /.learning/
+
+# 课程自带的测试依赖与配置
+.grader/
+.provenance-manifest
+conftest.py
+grader.json
+pytest.ini
+tests/
+
+# 解锁题答案的本地记录
+.unlocked.json
