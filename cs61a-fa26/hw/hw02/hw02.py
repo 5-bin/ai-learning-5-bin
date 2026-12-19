@@ -98,7 +98,15 @@ def make_repeater(f, n):
     >>> make_repeater(square, 3)(5) # square(square(square(5)))
     390625
     """
-    "*** YOUR CODE HERE ***"
+
+    def repeater(x):
+        k = 0
+        while k < n:
+            x = f(x)
+            k += 1
+        return x
+
+    return repeater
 
 
 def composite_identity(f, g):
@@ -117,7 +125,7 @@ def composite_identity(f, g):
     >>> l
     True
     """
-    "*** YOUR CODE HERE ***"
+    return lambda x: f(g(x)) == g(f(x))
 
 
 def zero(f):
