@@ -1,6 +1,6 @@
 # 环境图练习
 
-对应 CS61A Fall 2026 的 Lecture 4–6 与教材 1.6，共三张图，画的都是代码执行完时的状态。
+对应 CS61A Fall 2026 的 Lecture 4–6 与教材 1.6，共四张图，画的都是代码执行完时的状态。
 
 图例：灰框是全局帧，紫框是调用产生的局部帧，绿框是函数值。实线表示名字绑定到哪个函数，左侧虚线指向父帧。
 
@@ -45,3 +45,31 @@ r = twice(square)(3)
 ![twice 与 lambda 的环境图](03-twice-lambda.svg)
 
 f3、f4 在 f2 执行时被调用，但 `λ(y)` 定义在全局，所以父帧是 Global。父帧由定义位置决定，与调用位置无关。
+
+## 4. Lab 2 Q6：同名函数与形参
+
+```python
+n = 7
+
+def f(x):
+    n = 8
+    return x + 1
+
+def g(x):
+    n = 9
+    def h():
+        return x + 1
+    return h
+
+def f(f, x):
+    return f(x + n)
+
+f = f(g, n)
+g = (lambda y: y())(f)
+```
+
+![Lab 2 Q6 的环境图](04-lab02-q6.svg)
+
+- 第二个 `def f` 覆盖了第一个，所以 `n = 8` 从未执行。
+- f1 中的 `f` 是形参，指向 `g`；`n` 沿父帧在 Global 找到 7，因此传给 `g` 的是 14。
+- f4 由 f3 调用，但 `h` 定义在 f2，所以父帧是 f2，`x` 取 14，返回 15。
