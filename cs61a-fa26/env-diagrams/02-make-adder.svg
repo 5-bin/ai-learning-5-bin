@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="454" viewBox="0 0 680 454" role="img" font-family="Menlo, Consolas, monospace" font-size="13">
+<title>make_adder 的环境图</title><desc>add_three 指向 parent 为 f1 的 adder；f1 中 n 为 3；f2 中 k 为 4，返回 7。</desc>
+<defs><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1D9E75"/></marker><marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7F77DD"/></marker></defs>
+<rect width="680" height="454" fill="#FFFFFF"/>
+<rect x="40" y="40" width="260" height="120" rx="4" fill="#EFEFEF" stroke="#5E5E5E"/>
+<text x="52" y="65" fill="#2C2C2C" font-weight="bold">Global</text>
+<text x="205" y="93" fill="#2C2C2C" text-anchor="end">make_adder</text>
+<text x="205" y="119" fill="#2C2C2C" text-anchor="end">add_three</text>
+<text x="205" y="145" fill="#2C2C2C" text-anchor="end">r</text>
+<text x="250" y="145" fill="#2C2C2C" text-anchor="middle">7</text>
+<rect x="40" y="180" width="260" height="120" rx="4" fill="#EEEDFE" stroke="#534AB7"/>
+<text x="52" y="205" fill="#26215C" font-weight="bold">f1: make_adder [parent=Global]</text>
+<text x="205" y="233" fill="#26215C" text-anchor="end">n</text>
+<text x="250" y="233" fill="#26215C" text-anchor="middle">3</text>
+<text x="205" y="259" fill="#26215C" text-anchor="end">adder</text>
+<text x="205" y="285" fill="#26215C" text-anchor="end">Return value</text>
+<rect x="40" y="320" width="260" height="94" rx="4" fill="#EEEDFE" stroke="#534AB7"/>
+<text x="52" y="345" fill="#26215C" font-weight="bold">f2: adder [parent=f1]</text>
+<text x="205" y="373" fill="#26215C" text-anchor="end">k</text>
+<text x="250" y="373" fill="#26215C" text-anchor="middle">4</text>
+<text x="205" y="399" fill="#26215C" text-anchor="end">Return value</text>
+<text x="250" y="399" fill="#26215C" text-anchor="middle">7</text>
+<rect x="380" y="74" width="260" height="28" rx="4" fill="#E1F5EE" stroke="#0F6E56"/>
+<text x="510" y="92" fill="#04342C" font-size="12" text-anchor="middle">func make_adder(n) [parent=Global]</text>
+<rect x="380" y="176" width="260" height="28" rx="4" fill="#E1F5EE" stroke="#0F6E56"/>
+<text x="510" y="194" fill="#04342C" font-size="12" text-anchor="middle">func adder(k) [parent=f1]</text>
+<circle cx="250" cy="88" r="3" fill="#1D9E75"/><path d="M250 88C340 88 330 88 379 88" fill="none" stroke="#1D9E75" stroke-width="1.5" marker-end="url(#g)"/>
+<circle cx="250" cy="114" r="3" fill="#1D9E75"/><path d="M250 114C340 114 330 182 379 182" fill="none" stroke="#1D9E75" stroke-width="1.5" marker-end="url(#g)"/>
+<circle cx="250" cy="254" r="3" fill="#1D9E75"/><path d="M250 254C340 254 330 190 379 190" fill="none" stroke="#1D9E75" stroke-width="1.5" marker-end="url(#g)"/>
+<circle cx="250" cy="280" r="3" fill="#1D9E75"/><path d="M250 280C340 280 330 198 379 198" fill="none" stroke="#1D9E75" stroke-width="1.5" marker-end="url(#g)"/>
+<path d="M40 205L24 205L24 110L39 110" fill="none" stroke="#7F77DD" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#p)"/>
+<path d="M40 345L24 345L24 250L39 250" fill="none" stroke="#7F77DD" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#p)"/>
+</svg>

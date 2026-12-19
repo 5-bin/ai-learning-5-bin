@@ -2,7 +2,7 @@
 
 - 课程主页：https://cs61a.org/fa26/
 - 教材：https://composingprograms.com/3ed/
-- 目录：`labs/` 为实验，`hw/` 为作业，`projects/` 为项目。
+- 目录：`labs/` 为实验，`hw/` 为作业，`projects/` 为项目，`env-diagrams/` 为环境图练习。
 
 ## 进度
 
@@ -11,3 +11,4 @@
 | Lab 0 | 环境与入门 | 2 / 2 通过 |
 | Lab 1 | 函数与控制 | 8 / 8 通过 |
 | HW 1 | 函数 | 6 / 6 通过 |
+| [环境图练习](env-diagrams/README.md) | 高阶函数与环境图 | 3 张，已用 Python Tutor 核对 |

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="340" viewBox="0 0 680 340" role="img" font-family="Menlo, Consolas, monospace" font-size="13">
+<title>局部名字的环境图</title><desc>Global 中 x 为 2、r 为 5；f1 是 g 的局部帧，y 为 2，x 为 4，返回 5。</desc>
+<defs><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1D9E75"/></marker><marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7F77DD"/></marker></defs>
+<rect width="680" height="340" fill="#FFFFFF"/>
+<rect x="40" y="40" width="260" height="120" rx="4" fill="#EFEFEF" stroke="#5E5E5E"/>
+<text x="52" y="65" fill="#2C2C2C" font-weight="bold">Global</text>
+<text x="205" y="93" fill="#2C2C2C" text-anchor="end">x</text>
+<text x="250" y="93" fill="#2C2C2C" text-anchor="middle">2</text>
+<text x="205" y="119" fill="#2C2C2C" text-anchor="end">g</text>
+<text x="205" y="145" fill="#2C2C2C" text-anchor="end">r</text>
+<text x="250" y="145" fill="#2C2C2C" text-anchor="middle">5</text>
+<rect x="40" y="180" width="260" height="120" rx="4" fill="#EEEDFE" stroke="#534AB7"/>
+<text x="52" y="205" fill="#26215C" font-weight="bold">f1: g [parent=Global]</text>
+<text x="205" y="233" fill="#26215C" text-anchor="end">y</text>
+<text x="250" y="233" fill="#26215C" text-anchor="middle">2</text>
+<text x="205" y="259" fill="#26215C" text-anchor="end">x</text>
+<text x="250" y="259" fill="#26215C" text-anchor="middle">4</text>
+<text x="205" y="285" fill="#26215C" text-anchor="end">Return value</text>
+<text x="250" y="285" fill="#26215C" text-anchor="middle">5</text>
+<rect x="380" y="100" width="260" height="28" rx="4" fill="#E1F5EE" stroke="#0F6E56"/>
+<text x="510" y="118" fill="#04342C" font-size="12" text-anchor="middle">func g(y) [parent=Global]</text>
+<circle cx="250" cy="114" r="3" fill="#1D9E75"/><path d="M250 114C340 114 330 114 379 114" fill="none" stroke="#1D9E75" stroke-width="1.5" marker-end="url(#g)"/>
+<path d="M40 205L24 205L24 110L39 110" fill="none" stroke="#7F77DD" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#p)"/>
+</svg>
