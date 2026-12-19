@@ -57,4 +57,4 @@ python3 "Task 0/Bonus-进阶/2-斗地主发牌/main.py"
 
 ## Markdown 作业
 
-可直接在 GitHub 阅读 [《我的疯狂一天》](Task%200/作业2/crazy-day.md)。仓库根目录的 `crazy-day.md` 和 `咖啡.jpg` 保留了最初提交的 Markdown 作业，Task 0 目录中也收录了这份作业及配图。
+可直接在 GitHub 阅读 [《我的疯狂一天》](Task%200/作业2/crazy-day.md)。作业正文和配图都在 `作业2/` 目录中。
