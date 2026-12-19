@@ -16,7 +16,13 @@ def piecewise(f, g, b):
     >>> abs_value(-1)
     1
     """
-    "*** YOUR CODE HERE ***"
+
+    def h(x):
+        if x < b:
+            return f(x)
+        return g(x)
+
+    return h
 
 
 def sum_digits(y):
@@ -25,6 +31,7 @@ def sum_digits(y):
     while y > 0:
         total, y = total + y % 10, y // 10
     return total
+
 
 def is_prime(n):
     """Return whether positive integer n is prime."""
@@ -36,6 +43,7 @@ def is_prime(n):
             return False
         k += 1
     return True
+
 
 def count_cond(condition):
     """Returns a function with one parameter n that counts all the numbers i
@@ -61,10 +69,20 @@ def count_cond(condition):
     >>> count_primes(20)   # 2, 3, 5, 7, 11, 13, 17, 19
     8
     """
-    "*** YOUR CODE HERE ***"
+
+    def count(n):
+        i, total = 1, 0
+        while i <= n:
+            if condition(n, i):
+                total += 1
+            i += 1
+        return total
+
+    return count
 
 
-passphrase = 'REPLACE_THIS_WITH_PASSPHRASE'
+passphrase = "REPLACE_THIS_WITH_PASSPHRASE"
+
 
 def week3_survey(p):
     """
@@ -73,7 +91,8 @@ def week3_survey(p):
     '490cbafdbd19352a62ff3988211180244329a1d311d1ee5e4a452791'
     """
     import hashlib
-    return hashlib.sha224(p.encode('utf-8')).hexdigest()
+
+    return hashlib.sha224(p.encode("utf-8")).hexdigest()
 
 
 def cycle(f1, f2, f3):
@@ -102,4 +121,20 @@ def cycle(f1, f2, f3):
     >>> do_two_cycles(1)
     19
     """
-    "*** YOUR CODE HERE ***"
+
+    def g(n):
+        def h(x):
+            i = 0
+            while i < n:
+                if i % 3 == 0:
+                    x = f1(x)
+                elif i % 3 == 1:
+                    x = f2(x)
+                else:
+                    x = f3(x)
+                i += 1
+            return x
+
+        return h
+
+    return g
