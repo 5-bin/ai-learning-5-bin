@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="760" viewBox="0 0 720 760" role="img" font-family="Menlo, Consolas, monospace" font-size="13">
+<title>make_repeater 的环境图</title><desc>add_two 指向 parent 为 f1 的 repeater；f1 中 n 为 2；f2 是 repeater，返回 7；f3 和 f4 是 increment，parent 都是 Global，分别返回 6 和 7。</desc>
+<defs><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1D9E75"/></marker><marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7F77DD"/></marker></defs>
+<rect width="720" height="760" fill="#FFFFFF"/>
+<rect x="40" y="40" width="260" height="146" rx="4" fill="#EFEFEF" stroke="#5E5E5E"/>
+<text x="52" y="65" fill="#2C2C2C" font-weight="bold">Global</text>
+<text x="205" y="93" fill="#2C2C2C" text-anchor="end">increment</text>
+<text x="205" y="119" fill="#2C2C2C" text-anchor="end">make_repeater</text>
+<text x="205" y="145" fill="#2C2C2C" text-anchor="end">add_two</text>
+<text x="205" y="171" fill="#2C2C2C" text-anchor="end">r</text>
+<text x="250" y="171" fill="#2C2C2C" text-anchor="middle">7</text>
+<rect x="40" y="206" width="260" height="146" rx="4" fill="#EEEDFE" stroke="#534AB7"/>
+<text x="52" y="231" fill="#26215C" font-weight="bold" font-size="12">f1: make_repeater [parent=Global]</text>
+<text x="205" y="259" fill="#26215C" text-anchor="end">f</text>
+<text x="205" y="285" fill="#26215C" text-anchor="end">n</text>
+<text x="250" y="285" fill="#26215C" text-anchor="middle">2</text>
+<text x="205" y="311" fill="#26215C" text-anchor="end">repeater</text>
+<text x="205" y="337" fill="#26215C" text-anchor="end">Return value</text>
+<rect x="40" y="372" width="260" height="120" rx="4" fill="#EEEDFE" stroke="#534AB7"/>
+<text x="52" y="397" fill="#26215C" font-weight="bold">f2: repeater [parent=f1]</text>
+<text x="205" y="425" fill="#26215C" text-anchor="end">x</text>
+<text x="250" y="425" fill="#26215C" text-anchor="middle">7</text>
+<text x="205" y="451" fill="#26215C" text-anchor="end">k</text>
+<text x="250" y="451" fill="#26215C" text-anchor="middle">2</text>
+<text x="205" y="477" fill="#26215C" text-anchor="end">Return value</text>
+<text x="250" y="477" fill="#26215C" text-anchor="middle">7</text>
+<rect x="40" y="512" width="260" height="94" rx="4" fill="#EEEDFE" stroke="#534AB7"/>
+<text x="52" y="537" fill="#26215C" font-weight="bold">f3: increment [parent=Global]</text>
+<text x="205" y="565" fill="#26215C" text-anchor="end">x</text>
+<text x="250" y="565" fill="#26215C" text-anchor="middle">5</text>
+<text x="205" y="591" fill="#26215C" text-anchor="end">Return value</text>
+<text x="250" y="591" fill="#26215C" text-anchor="middle">6</text>
+<rect x="40" y="626" width="260" height="94" rx="4" fill="#EEEDFE" stroke="#534AB7"/>
+<text x="52" y="651" fill="#26215C" font-weight="bold">f4: increment [parent=Global]</text>
+<text x="205" y="679" fill="#26215C" text-anchor="end">x</text>
+<text x="250" y="679" fill="#26215C" text-anchor="middle">6</text>
+<text x="205" y="705" fill="#26215C" text-anchor="end">Return value</text>
+<text x="250" y="705" fill="#26215C" text-anchor="middle">7</text>
+<rect x="380" y="74" width="310" height="28" rx="4" fill="#E1F5EE" stroke="#0F6E56"/>
+<text x="535" y="92" fill="#04342C" font-size="12" text-anchor="middle">func make_repeater(f, n) [parent=Global]</text>
+<rect x="380" y="186" width="310" height="28" rx="4" fill="#E1F5EE" stroke="#0F6E56"/>
+<text x="535" y="204" fill="#04342C" font-size="12" text-anchor="middle">func increment(x) [parent=Global]</text>
+<rect x="380" y="306" width="310" height="28" rx="4" fill="#E1F5EE" stroke="#0F6E56"/>
+<text x="535" y="324" fill="#04342C" font-size="12" text-anchor="middle">func repeater(x) [parent=f1]</text>
+<circle cx="250" cy="88" r="3" fill="#1D9E75"/><path d="M250 88C340 88 330 194 379 194" fill="none" stroke="#1D9E75" stroke-width="1.5" marker-end="url(#g)"/>
+<circle cx="250" cy="114" r="3" fill="#1D9E75"/><path d="M250 114C340 114 330 88 379 88" fill="none" stroke="#1D9E75" stroke-width="1.5" marker-end="url(#g)"/>
+<circle cx="250" cy="140" r="3" fill="#1D9E75"/><path d="M250 140C340 140 330 312 379 312" fill="none" stroke="#1D9E75" stroke-width="1.5" marker-end="url(#g)"/>
+<circle cx="250" cy="254" r="3" fill="#1D9E75"/><path d="M250 254C340 254 330 206 379 206" fill="none" stroke="#1D9E75" stroke-width="1.5" marker-end="url(#g)"/>
+<circle cx="250" cy="306" r="3" fill="#1D9E75"/><path d="M250 306C340 306 330 320 379 320" fill="none" stroke="#1D9E75" stroke-width="1.5" marker-end="url(#g)"/>
+<circle cx="250" cy="332" r="3" fill="#1D9E75"/><path d="M250 332C340 332 330 328 379 328" fill="none" stroke="#1D9E75" stroke-width="1.5" marker-end="url(#g)"/>
+<path d="M40 231L28 231L28 120L39 120" fill="none" stroke="#7F77DD" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#p)"/>
+<path d="M40 397L28 397L28 290L39 290" fill="none" stroke="#7F77DD" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#p)"/>
+<path d="M40 537L17 537L17 92L39 92" fill="none" stroke="#7F77DD" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#p)"/>
+<path d="M40 651L6 651L6 64L39 64" fill="none" stroke="#7F77DD" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#p)"/>
+</svg>

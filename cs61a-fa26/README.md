@@ -11,5 +11,6 @@
 | Lab 0 | 环境与入门 | 2 / 2 通过 |
 | Lab 1 | 函数与控制 | 8 / 8 通过 |
 | HW 1 | 函数 | 6 / 6 通过 |
-| [环境图练习](env-diagrams/README.md) | 高阶函数与环境图 | 4 张，已用 Python Tutor 核对 |
+| [环境图练习](env-diagrams/README.md) | 高阶函数与环境图 | 5 张，已用 Python Tutor 核对 |
 | Lab 2 | 高阶函数 | 6 / 6 通过（不含问卷 Q7） |
+| HW 2 | 高阶函数 | 10 / 10 通过 |

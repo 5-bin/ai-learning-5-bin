@@ -1,6 +1,6 @@
 # 环境图练习
 
-对应 CS61A Fall 2026 的 Lecture 4–6 与教材 1.6，共四张图，画的都是代码执行完时的状态。
+对应 CS61A Fall 2026 的 Lecture 4–6 与教材 1.6，共五张图，画的都是代码执行完时的状态。
 
 图例：灰框是全局帧，紫框是调用产生的局部帧，绿框是函数值。实线表示名字绑定到哪个函数，左侧虚线指向父帧。
 
@@ -73,3 +73,26 @@ g = (lambda y: y())(f)
 - 第二个 `def f` 覆盖了第一个，所以 `n = 8` 从未执行。
 - f1 中的 `f` 是形参，指向 `g`；`n` 沿父帧在 Global 找到 7，因此传给 `g` 的是 14。
 - f4 由 f3 调用，但 `h` 定义在 f2，所以父帧是 f2，`x` 取 14，返回 15。
+
+## 5. HW 2 Q3：make_repeater
+
+```python
+def increment(x):
+    return x + 1
+def make_repeater(f, n):
+    def repeater(x):
+        k = 0
+        while k < n:
+            x = f(x)
+            k += 1
+        return x
+    return repeater
+add_two = make_repeater(increment, 2)
+r = add_two(5)
+```
+
+![make_repeater 的环境图](05-make-repeater.svg)
+
+- `add_two` 指向 `repeater`，所以 f2 的标题是 `repeater`，父帧是 f1，`f` 和 `n` 都在 f1 中找到。
+- f2 中 `x` 依次为 5、6、7，`k` 依次为 0、1、2，图中只画最后的值。
+- f3、f4 由 f2 调用，但 `increment` 定义在全局，所以父帧是 Global。
