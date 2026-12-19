@@ -1,6 +1,5 @@
 """Homework 2: Higher-Order Functions."""
 
-
 from operator import add, mul
 
 
@@ -23,7 +22,11 @@ def product(n, term):
     >>> product(3, triple)    # 1*3 * 2*3 * 3*3
     162
     """
-    "*** YOUR CODE HERE ***"
+    result, k = 1, 1
+    while k <= n:
+        result = result * term(k)
+        k += 1
+    return result
 
 
 def accumulate(fuse, start, n, term):
@@ -45,7 +48,11 @@ def accumulate(fuse, start, n, term):
     >>> accumulate(lambda x, y: x + y + 1, 2, 3, square)
     19
     """
-    "*** YOUR CODE HERE ***"
+    result, k = start, 1
+    while k <= n:
+        result = fuse(result, term(k))
+        k += 1
+    return result
 
 
 def summation_using_accumulate(n, term):
@@ -60,7 +67,7 @@ def summation_using_accumulate(n, term):
     >>> [type(x).__name__ for x in ast.parse(inspect.getsource(summation_using_accumulate)).body[0].body]
     ['Expr', 'Return']
     """
-    return ____
+    return accumulate(add, 0, n, term)
 
 
 def product_using_accumulate(n, term):
@@ -75,7 +82,7 @@ def product_using_accumulate(n, term):
     >>> [type(x).__name__ for x in ast.parse(inspect.getsource(product_using_accumulate)).body[0].body]
     ['Expr', 'Return']
     """
-    return ____
+    return accumulate(mul, 1, n, term)
 
 
 def make_repeater(f, n):
@@ -116,18 +123,23 @@ def composite_identity(f, g):
 def zero(f):
     return lambda x: x
 
+
 def successor(n):
     return lambda f: lambda x: f(n(f)(x))
+
 
 def one(f):
     """Church numeral 1: same as successor(zero)"""
     "*** YOUR CODE HERE ***"
 
+
 def two(f):
     """Church numeral 2: same as successor(successor(zero))"""
     "*** YOUR CODE HERE ***"
 
+
 three = successor(two)
+
 
 def church_to_int(n):
     """Convert the Church numeral n to a Python integer.
@@ -143,6 +155,7 @@ def church_to_int(n):
     """
     "*** YOUR CODE HERE ***"
 
+
 def add_church(m, n):
     """Return the Church numeral for m + n, for Church numerals m and n.
 
@@ -150,6 +163,7 @@ def add_church(m, n):
     5
     """
     "*** YOUR CODE HERE ***"
+
 
 def mul_church(m, n):
     """Return the Church numeral for m * n, for Church numerals m and n.
@@ -161,6 +175,7 @@ def mul_church(m, n):
     12
     """
     "*** YOUR CODE HERE ***"
+
 
 def pow_church(m, n):
     """Return the Church numeral m ** n, for Church numerals m and n.
@@ -176,11 +191,14 @@ def pow_church(m, n):
 def square(x):
     return x * x
 
+
 def identity(x):
     return x
 
+
 def triple(x):
     return 3 * x
+
 
 def increment(x):
     return x + 1
