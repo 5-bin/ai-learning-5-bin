@@ -45,14 +45,14 @@ htmlcov/
 *.log
 
 # 斗地主脚本生成的手牌和底牌
-/Task 0/**/player[123].txt
-/Task 0/**/others.txt
+/foundation0/**/player[123].txt
+/foundation0/**/others.txt
 
 # 校园游戏的本地存档
-/Task 1/Campus_IF_Love_副本/saves/*.json
+/foundation1/Campus_IF_Love_副本/saves/*.json
 
 # 本地 AI 协作配置与迁移资料，不提交
 /CLAUDE.md
 /.cache/
-/Task 1/Pokemon_Example_副本/AGENTS.md
+/foundation1/Pokemon_Example_副本/AGENTS.md
 /.claude/
