@@ -60,11 +60,19 @@ else:
 ## 夜晚：为今天存档
 
 晚上 10 点，我把今天的经历写成这篇 Markdown 文章。
-最后，我用下面的 Git 命令查看文件状态：
+最后，我用 Git 命令行把它提交并推送到 GitHub：
 
 ```bash
 git status
+git add foundation0/作业2/crazy-day.md
+git commit -m "docs: 更新 crazy-day"
+git push
 ```
 
-屏幕上出现了 `crazy-day.md`，
+### Git 操作记录
+
+下图是我在终端中查看文件状态和最近 3 次提交的画面：
+
+![在终端中查看 Git 状态和提交记录](./git-terminal.png)
+
 这场忙乱又有趣的冒险也终于画上了句号。

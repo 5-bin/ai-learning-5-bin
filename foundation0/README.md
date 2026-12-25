@@ -6,9 +6,9 @@
 
 | 目录 | 内容 |
 | --- | --- |
-| [作业2](作业2/) | Markdown 文章《我的疯狂一天》，练习标题、图片、链接、代码块、表格和列表 |
+| [作业2](作业2/) | Markdown 文章《我的疯狂一天》，练习标题、图片、链接、代码块、表格和列表，附 Git 操作截图 |
 | [作业3](作业3/) | 第一个 Python 程序：输出 `Hello, World!` |
-| [作业4](作业4/) | A+B、陶陶摘苹果、闰年展示、素数判断 |
+| [作业4](作业4/) | A+B、陶陶摘苹果、闰年展示、素数判断、`I_love_` 改名 |
 | [Bonus-基础](Bonus-基础/) | 排序、循环、字符串、列表、字典、函数、类与文件读写 |
 | [Bonus-进阶](Bonus-进阶/) | 装饰器、排序发牌、列表推导式、魔术方法、正则表达式 |
 
@@ -43,6 +43,9 @@ python3 foundation0/作业3/HelloWorld.py
 
 # A+B：运行后输入两个整数，例如 3 5，程序输出 8
 python3 foundation0/作业4/1-AplusB.py
+
+# I_love_ 改名：用管道传入题目样例 2，程序输出 I_love_evol_I
+printf '2\nMikhailRubinchik\nevol_I\n1\n1 2\n' | python3 foundation0/作业4/5-I_love改名.py
 
 # 九九乘法表
 python3 foundation0/Bonus-基础/2-九九乘法表.py
